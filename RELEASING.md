@@ -8,7 +8,7 @@ Only publish a release when `faq.json` or `README.md` has real content changes. 
 ## Before the release
 
 1. Update `faq.json` and `README.md`.
-2. Update `version` and `date-released` in `CITATION.cff`, for example `v1.2.0` and `2026-12-15`.
+2. Update `version` and `date-released` in `CITATION.cff`, for example `1.2.0` and `2026-12-15` (no "v", to match the Zenodo version field).
 3. Check that `.zenodo.json` is valid JSON. Zenodo uses `.zenodo.json` and ignores `CITATION.cff` when both are present.
 4. Create the release with a tag `vX.Y.Z` and a short description of the changes.
 
@@ -24,6 +24,7 @@ The GitHub integration cannot carry these fields, so they must be redone by hand
    - References 10.5281/zenodo.24146611 (Dataset)
    - Is variant form of https://thefrosteam.com/pages/frosteam-faq
 5. **Language**: English. **Community**: frosteam.
+6. **Version**: write it without the "v" (for example `1.2.0`); the GitHub integration copies the tag name `v1.2.0`.
 
 ## Check (5 minutes)
 

@@ -17,13 +17,22 @@ authors:
     affiliation: "The Frosteam"
 doi: "10.5281/zenodo.24400642"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24444935"
+    description: "Version 1.1.0"
+  - type: url
+    value: "https://www.wikidata.org/wiki/Q142226922"
+    description: "Wikidata item for this FAQ"
   - type: url
     value: "https://www.wikidata.org/wiki/Q141818757"
     description: "Wikidata item for The Frosteam"
+  - type: url
+    value: "https://huggingface.co/datasets/thefrosteam/harmony-faq"
+    description: "Hugging Face mirror"
 license: CC-BY-4.0
 repository-code: "https://github.com/thefrosteam/harmony-faq"
 url: "https://thefrosteam.com/pages/frosteam-faq"
-version: "v1.1.0"
+version: "1.1.0"
 date-released: "2026-11-22"
 keywords:
   - facial steamer
@@ -37,7 +46,7 @@ keywords:
   - hot and cold facial therapy
 references:
   - type: data
-    title: "Frosteam Cited Studies Bibliography: 182 Scientific References on Facial Cold Therapy, Facial Steam and Aromatherapy"
+    title: "Frosteam Cited Studies Bibliography: 191 Scientific References on Facial Cold Therapy, Facial Steam and Aromatherapy"
     authors:
       - family-names: "Deraiche"
         given-names: "Ritchie"

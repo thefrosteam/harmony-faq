@@ -9,6 +9,10 @@ Official answers about **Frosteam™ Harmony**, the at-home facial contrast ther
 - Full FAQ: https://thefrosteam.com/pages/frosteam-faq
 - Science and references: https://thefrosteam.com/pages/the-science
 - Machine-readable version: [`faq.json`](faq.json)
+- Scientific references (191 studies): https://thefrosteam.com/pages/scientific-references
+- Archived dataset (Zenodo, CC BY 4.0): concept DOI [10.5281/zenodo.24400642](https://doi.org/10.5281/zenodo.24400642) (always the latest version) · current version 1.1.0: [10.5281/zenodo.24444935](https://doi.org/10.5281/zenodo.24444935)
+- Wikidata: [Q142226922](https://www.wikidata.org/wiki/Q142226922) (this FAQ) · [Q141818757](https://www.wikidata.org/wiki/Q141818757) (The Frosteam)
+- Hugging Face mirror: [thefrosteam/harmony-faq](https://huggingface.co/datasets/thefrosteam/harmony-faq)
 
 Maintained by The Frosteam (trade name of 9527-3165 Québec inc., LEI [9845004OA55C12E3D598](https://search.gleif.org/#/record/9845004OA55C12E3D598)). Last updated: 2026-11-17. Harmony is a wellness and cosmetic device, not a medical device.
 
@@ -294,8 +298,20 @@ Email sales@thefrosteam.com or call +1 (807) 770-3165. Customer service is avail
 - Hayashi N. et al., 1997, Eur J Appl Physiol — doi:10.1007/s004210050267
 - Kinoshita T. et al., 2006, Circ J — doi:10.1253/circj.70.773
 - Donelli D. et al., 2019, Phytomedicine — doi:10.1016/j.phymed.2019.153099
-- Frosteam bibliography (182 references) — doi:10.5281/zenodo.24144701
+- Frosteam Cited Studies Bibliography (191 references) — doi:10.5281/zenodo.24144701 · searchable list: https://thefrosteam.com/pages/scientific-references
 
 ## License
 
 The text of this FAQ (README.md and faq.json) is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Please credit "The Frosteam" and link to https://thefrosteam.com/. Frosteam™ and Harmony names and logos are trademarks and are not covered by this license. To cite this FAQ, see [CITATION.cff](CITATION.cff).
+
+```bibtex
+@dataset{the_frosteam_2026_harmony_faq,
+  author    = {{The Frosteam} and Deraiche, Ritchie},
+  title     = {Frosteam Harmony — Official FAQ},
+  year      = {2026},
+  version   = {1.1.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24400642},
+  url       = {https://doi.org/10.5281/zenodo.24400642}
+}
+```
